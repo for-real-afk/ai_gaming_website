@@ -1,0 +1,84 @@
+   ▲ Next.js 15.5.29
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (116kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (272kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled successfully in 35.2s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/15) ...
+   Generating static pages (3/15) 
+   Generating static pages (7/15) 
+   Generating static pages (11/15) 
+ ✓ Generating static pages (15/15)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                    4.25 kB         148 kB
+├ ƒ /_not-found                            997 B         105 kB
+├ ƒ /admin                                 169 B         107 kB
+├ ƒ /admin/adjustments                     166 B         112 kB
+├ ƒ /admin/adoption                      2.11 kB         106 kB
+├ ƒ /admin/audit                           166 B         112 kB
+├ ƒ /admin/dry-run                         166 B         112 kB
+├ ƒ /admin/games                           167 B         112 kB
+├ ƒ /admin/people                        3.24 kB         107 kB
+├ ƒ /admin/question-banks                3.47 kB         107 kB
+├ ƒ /admin/solutions                     4.36 kB         108 kB
+├ ƒ /admin/solutions-log                 3.27 kB         107 kB
+├ ƒ /admin/unmapped                        166 B         112 kB
+├ ƒ /admin/users                           165 B         112 kB
+├ ƒ /api/admin/adoption                    205 B         104 kB
+├ ƒ /api/admin/people                      205 B         104 kB
+├ ƒ /api/admin/solutions                   205 B         104 kB
+├ ƒ /api/admin/solutions-log               205 B         104 kB
+├ ƒ /api/admin/tools                       205 B         104 kB
+├ ƒ /api/auth                              205 B         104 kB
+├ ƒ /api/awards/finals                     205 B         104 kB
+├ ƒ /api/boards                            205 B         104 kB
+├ ƒ /api/boards/vp                         205 B         104 kB
+├ ƒ /api/breaker/board                     205 B         104 kB
+├ ƒ /api/breaker/hint                      205 B         104 kB
+├ ƒ /api/breaker/session                   205 B         104 kB
+├ ƒ /api/breaker/turn                      205 B         104 kB
+├ ƒ /api/challenge                         205 B         104 kB
+├ ƒ /api/challenge/[day]                   205 B         104 kB
+├ ƒ /api/escape                            205 B         104 kB
+├ ƒ /api/escape/board                      205 B         104 kB
+├ ƒ /api/faq                               205 B         104 kB
+├ ƒ /api/heist                             205 B         104 kB
+├ ƒ /api/heist/board                       205 B         104 kB
+├ ƒ /api/hotseat                           205 B         104 kB
+├ ƒ /api/hotseat/banks                     205 B         104 kB
+├ ƒ /api/me                                205 B         104 kB
+├ ƒ /api/scan                              205 B         104 kB
+├ ƒ /api/solutions                         205 B         104 kB
+├ ƒ /auth/signout                          205 B         104 kB
+├ ƒ /awards                               7.4 kB         132 kB
+├ ƒ /challenge                           3.53 kB         140 kB
+├ ƒ /challenge/[day]                     8.85 kB         150 kB
+├ ƒ /games                               4.74 kB         112 kB
+├ ƒ /games/[activityId]                  2.86 kB         135 kB
+├ ƒ /games/[activityId]/play             6.05 kB         148 kB
+├ ƒ /landing                             6.42 kB         131 kB
+├ ƒ /leaderboard                         1.68 kB         132 kB
+├ ƒ /live                                17.9 kB         144 kB
+├ ƒ /login                                 205 B         104 kB
+├ ƒ /onboarding                          10.8 kB         135 kB
+├ ƒ /points                                169 B         107 kB
+├ ƒ /profile                             5.01 kB         120 kB
+├ ƒ /register                              205 B         104 kB
+├ ƒ /scan/[id]                           2.38 kB         113 kB
+└ ƒ /solutions                           3.47 kB         107 kB
++ First Load JS shared by all             104 kB
+  ├ chunks/1255-b84741b894bb9354.js      46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js  54.2 kB
+  └ other shared chunks (total)          2.72 kB
+
+
+ƒ Middleware                             93.3 kB
+
+ƒ  (Dynamic)  server-rendered on demand
+

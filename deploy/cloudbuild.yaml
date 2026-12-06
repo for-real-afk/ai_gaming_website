@@ -1,0 +1,16 @@
+# Image build on Cloud Build (no local Docker needed). Called by deploy/deploy.sh, which fills the substitutions.
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --tag=${_IMAGE}
+      - --build-arg=NEXT_PUBLIC_SUPABASE_URL=${_SUPABASE_URL}
+      - --build-arg=NEXT_PUBLIC_SUPABASE_ANON_KEY=${_SUPABASE_ANON_KEY}
+      - --build-arg=NEXT_PUBLIC_SITE_URL=${_SITE_URL}
+      - --build-arg=NEXT_PUBLIC_BOOKING_URL=${_BOOKING_URL}
+      - --build-arg=HOT_SEAT_CLOSES_AT=${_HOT_SEAT_CLOSES_AT}
+      - .
+images:
+  - ${_IMAGE}
+options:
+  logging: CLOUD_LOGGING_ONLY

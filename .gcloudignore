@@ -1,0 +1,20 @@
+# What `gcloud builds submit` uploads. Same exclusions as .dockerignore, but the Dockerfile must be uploaded.
+.env*
+!.env.example
+deploy/*.env
+.git
+node_modules
+.next
+perf/
+scripts/
+scratchpad/
+supabase/
+*.md
+.vscode
+.claude
+coverage
+graphify-out
+# Never upload: answers sheet, private files, third-party design kit
+review/
+private/
+_design-ref/

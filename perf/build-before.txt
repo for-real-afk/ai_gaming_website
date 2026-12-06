@@ -1,0 +1,75 @@
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    5.42 kB         205 kB
+├ ○ /_not-found                            997 B         104 kB
+├ ƒ /admin                                 169 B         106 kB
+├ ƒ /admin/adjustments                     166 B         111 kB
+├ ƒ /admin/adoption                      2.11 kB         105 kB
+├ ƒ /admin/audit                           166 B         111 kB
+├ ƒ /admin/dry-run                         166 B         111 kB
+├ ƒ /admin/games                           167 B         111 kB
+├ ƒ /admin/people                        3.24 kB         106 kB
+├ ƒ /admin/question-banks                3.47 kB         106 kB
+├ ƒ /admin/solutions                     4.36 kB         107 kB
+├ ƒ /admin/solutions-log                 3.27 kB         106 kB
+├ ƒ /admin/unmapped                        166 B         111 kB
+├ ƒ /admin/users                           165 B         111 kB
+├ ƒ /api/admin/adoption                    200 B         103 kB
+├ ƒ /api/admin/people                      200 B         103 kB
+├ ƒ /api/admin/solutions                   200 B         103 kB
+├ ƒ /api/admin/solutions-log               200 B         103 kB
+├ ƒ /api/admin/tools                       200 B         103 kB
+├ ƒ /api/auth                              200 B         103 kB
+├ ƒ /api/boards                            200 B         103 kB
+├ ƒ /api/boards/vp                         200 B         103 kB
+├ ƒ /api/breaker/board                     200 B         103 kB
+├ ƒ /api/breaker/hint                      200 B         103 kB
+├ ƒ /api/breaker/session                   200 B         103 kB
+├ ƒ /api/breaker/turn                      200 B         103 kB
+├ ƒ /api/challenge                         200 B         103 kB
+├ ƒ /api/challenge/[day]                   200 B         103 kB
+├ ƒ /api/escape                            200 B         103 kB
+├ ƒ /api/escape/board                      200 B         103 kB
+├ ƒ /api/faq                               200 B         103 kB
+├ ƒ /api/heist                             200 B         103 kB
+├ ƒ /api/heist/board                       200 B         103 kB
+├ ƒ /api/hotseat                           200 B         103 kB
+├ ƒ /api/hotseat/banks                     200 B         103 kB
+├ ƒ /api/scan                              200 B         103 kB
+├ ƒ /api/solutions                         200 B         103 kB
+├ ƒ /auth/signout                          200 B         103 kB
+├ ○ /awards                              2.95 kB         201 kB
+├ ○ /challenge                            3.6 kB         197 kB
+├ ƒ /challenge/[day]                     8.36 kB         207 kB
+├ ○ /dev/awards                          1.75 kB         150 kB
+├ ○ /dev/breaker-mockup                    254 B         103 kB
+├ ○ /dev/escape-mockup                   1.78 kB         151 kB
+├ ○ /dev/heist-mockup                      200 B         103 kB
+├ ○ /dev/hot-seat-mockup                 7.32 kB         148 kB
+├ ○ /dev/onboarding                      1.03 kB         155 kB
+├ ○ /games                               4.75 kB         111 kB
+├ ● /games/[activityId]                  1.41 kB         204 kB
+├   ├ /games/agent-breaker
+├   ├ /games/honeyhollow-heist
+├   ├ /games/escape-room
+├   └ /games/hot-seat
+├ ƒ /games/[activityId]/play             53.2 kB         266 kB
+├ ƒ /landing                             6.18 kB         149 kB
+├ ○ /leaderboard                         3.02 kB         200 kB
+├ ○ /live                                4.49 kB         212 kB
+├ ƒ /login                                 200 B         103 kB
+├ ƒ /onboarding                            171 B         154 kB
+├ ○ /points                                169 B         106 kB
+├ ○ /profile                             5.02 kB         158 kB
+├ ƒ /scan/[id]                           2.25 kB         143 kB
+└ ○ /solutions                           3.47 kB         106 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-b84741b894bb9354.js      46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js  54.2 kB
+  └ other shared chunks (total)          2.06 kB
+
+
+ƒ Middleware                             53.5 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand

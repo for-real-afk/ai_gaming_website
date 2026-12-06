@@ -1,0 +1,29 @@
+#!/bin/sh
+# Only local public-main may be pushed, and only to the remote's main. Everything else is refused:
+# git push origin main, --all, --mirror, tags, deletes, and any public-main that shares history with main.
+# Install: sh scripts/install-hooks.sh (hooks are not versioned, so each clone installs it once).
+zero=0000000000000000000000000000000000000000
+refused=0
+
+refuse() {
+  echo "pre-push: REFUSED $1" >&2
+  refused=1
+}
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$local_sha" = "$zero" ]; then
+    refuse "deleting $remote_ref"
+  elif [ "$local_ref" != "refs/heads/public-main" ]; then
+    refuse "$local_ref -> $remote_ref (only public-main may be pushed)"
+  elif [ "$remote_ref" != "refs/heads/main" ]; then
+    refuse "$local_ref -> $remote_ref (public-main may only go to main)"
+  elif git rev-parse -q --verify refs/heads/main >/dev/null && git merge-base refs/heads/main "$local_sha" >/dev/null 2>&1; then
+    refuse "public-main shares history with main (it must stay an orphan snapshot)"
+  fi
+done
+
+if [ "$refused" -ne 0 ]; then
+  echo "pre-push: the only allowed push is: git push origin public-main:main" >&2
+  exit 1
+fi
+exit 0

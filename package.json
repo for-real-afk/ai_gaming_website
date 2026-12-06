@@ -1,0 +1,48 @@
+{
+  "name": "ai-week",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "check:prod-db": "tsx --conditions=react-server scripts/check-prod-db.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "check:all": "tsx scripts/check-all.ts",
+    "check:no-leaks": "tsx --conditions=react-server scripts/check-no-leaks.ts",
+    "check:rls": "tsx --conditions=react-server scripts/check-rls.ts",
+    "check:admin-guard": "tsx --conditions=react-server scripts/check-admin-guard.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.49.4",
+    "fflate": "^0.8.3",
+    "framer-motion": "^11.18.2",
+    "next": "15.5.29",
+    "qrcode": "^1.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "^4",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "^8.5.34"
+  }
+}
